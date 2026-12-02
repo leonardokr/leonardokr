@@ -42,6 +42,13 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-11-30T12:07:09+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-02T17:16:11+00:00"
     }
   ]
 }
