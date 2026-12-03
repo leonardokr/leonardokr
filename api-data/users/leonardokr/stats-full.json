@@ -6,11 +6,11 @@
     "repositories_count": 31,
     "total_stars": 29,
     "total_forks": 5,
-    "total_followers": 165,
+    "total_followers": 164,
     "total_following": 221,
-    "total_views": 184,
+    "total_views": 176,
     "views_from_date": "2026-11-17",
-    "total_clones": 712,
+    "total_clones": 708,
     "clones_from_date": "2026-11-17",
     "total_pull_requests": 148,
     "total_issues": 248,
@@ -115,7 +115,6 @@
   "contributions": {
     "total": 5476,
     "recent": [
-      17,
       33,
       28,
       13,
@@ -124,7 +123,8 @@
       0,
       6,
       0,
-      2
+      2,
+      0
     ]
   },
   "repositories": {
