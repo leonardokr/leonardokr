@@ -2,7 +2,7 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 5621,
+    "total_contributions": 5623,
     "repositories_count": 31,
     "total_stars": 29,
     "total_forks": 5,
@@ -13,7 +13,7 @@
     "total_clones": 660,
     "clones_from_date": "2026-11-17",
     "total_pull_requests": 148,
-    "total_issues": 243,
+    "total_issues": 242,
     "lines_added": 1176047,
     "lines_deleted": 559152,
     "avg_contribution_percent": "90.80%",
@@ -25,85 +25,85 @@
       "size": 909148,
       "occurrences": 7,
       "color": "#012456",
-      "prop": 3.9327356461754315
+      "prop": 3.9326885235491624
     },
     "Shell": {
       "size": 71692,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.31012077675538974
+      "prop": 0.31011706084189433
     },
     "C": {
       "size": 43686,
       "occurrences": 4,
       "color": "#555555",
-      "prop": 0.18897417080477535
+      "prop": 0.18897190648801815
     },
     "Batchfile": {
       "size": 7004,
       "occurrences": 7,
       "color": "#C1F12E",
-      "prop": 0.030297465831539777
+      "prop": 0.030297102802776157
     },
     "Python": {
-      "size": 18305946,
+      "size": 18306223,
       "occurrences": 11,
       "color": "#3572A5",
-      "prop": 79.18671808238324
+      "prop": 79.18696747023776
     },
     "JavaScript": {
       "size": 906392,
       "occurrences": 5,
       "color": "#f1e05a",
-      "prop": 3.9208139134752997
+      "prop": 3.920766933697014
     },
     "HTML": {
       "size": 579560,
       "occurrences": 4,
       "color": "#e34c26",
-      "prop": 2.5070244570712723
+      "prop": 2.506994417529547
     },
     "CSS": {
       "size": 337729,
       "occurrences": 4,
       "color": "#663399",
-      "prop": 1.4609270185351364
+      "prop": 1.4609095134892618
     },
     "Dockerfile": {
       "size": 1729,
       "occurrences": 3,
       "color": "#384d54",
-      "prop": 0.0074792002316865025
+      "prop": 0.007479110614791545
     },
     "Kotlin": {
       "size": 67785,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.2932201201300576
+      "prop": 0.2932166067227558
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.3910687361860274
+      "prop": 2.3910400860430796
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 5.562323171959531
+      "prop": 5.562256523371983
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04902790944241459
+      "prop": 0.04902732198267632
     },
     "C++": {
       "size": 36819,
       "occurrences": 1,
       "color": "#f34b7d",
-      "prop": 0.1592693310181986
+      "prop": 0.15926742262927115
     }
   },
   "streak": {
@@ -113,7 +113,7 @@
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 5621,
+    "total": 5623,
     "recent": [
       0,
       6,
@@ -124,7 +124,7 @@
       9,
       21,
       42,
-      2
+      4
     ]
   },
   "repositories": {
@@ -464,6 +464,13 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-08T11:01:37+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-08T11:26:56+00:00"
     }
   ]
 }
