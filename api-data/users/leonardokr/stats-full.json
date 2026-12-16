@@ -2,7 +2,7 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 5787,
+    "total_contributions": 5790,
     "repositories_count": 32,
     "total_stars": 29,
     "total_forks": 5,
@@ -14,8 +14,8 @@
     "clones_from_date": "2026-11-26",
     "total_pull_requests": 148,
     "total_issues": 237,
-    "lines_added": 1195091,
-    "lines_deleted": 565578,
+    "lines_added": 1195793,
+    "lines_deleted": 565678,
     "avg_contribution_percent": "91.11%",
     "collaborators_count": 7,
     "contributors_count": 6
@@ -107,15 +107,14 @@
     }
   },
   "streak": {
-    "current_streak": 15,
-    "current_streak_range": "Nov 30 - Dec 14, 2026",
+    "current_streak": 16,
+    "current_streak_range": "Nov 30 - Dec 15, 2026",
     "longest_streak": 34,
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 5787,
+    "total": 5790,
     "recent": [
-      21,
       42,
       44,
       22,
@@ -123,7 +122,8 @@
       16,
       3,
       3,
-      26,
+      27,
+      2,
       0
     ]
   },
@@ -165,13 +165,6 @@
     ]
   },
   "weekly_commits": [
-    {
-      "repo": "leonardokr/private-repo",
-      "sha": "private",
-      "description": "Private commit",
-      "is_private": true,
-      "timestamp": "2026-12-14T00:28:00+00:00"
-    },
     {
       "repo": "leonardokr/private-repo",
       "sha": "private",
@@ -303,6 +296,13 @@
       "sha": "private",
       "description": "Private commit",
       "is_private": true,
+      "timestamp": "2026-12-14T19:36:10+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
       "timestamp": "2026-12-14T19:39:26+00:00"
     },
     {
@@ -353,6 +353,20 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-15T01:22:39+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-15T23:34:13+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-16T01:19:56+00:00"
     }
   ]
 }
