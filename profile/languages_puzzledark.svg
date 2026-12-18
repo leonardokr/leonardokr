@@ -64,13 +64,13 @@
 <g transform="translate(20, 50)">
     <g class="animate-fade delay-2">
     <g clip-path="url(#treemap-clip)">
-      <rect class="puzzle-rect delay-1" x="1.00" y="1.00" width="270.16" height="89.45" rx="4.0" fill="#16ceaf"/>
-<text class="puzzle-text" x="136.08" y="43.72" text-anchor="middle" dominant-baseline="middle">Python</text>
-<text class="puzzle-percent" x="136.08" y="55.72" text-anchor="middle" dominant-baseline="middle">79.4%</text>
-<rect class="puzzle-rect delay-2" x="273.16" y="1.00" width="129.25" height="47.39" rx="4.0" fill="#5ba8eb"/>
+      <rect class="puzzle-rect delay-1" x="1.00" y="1.00" width="270.17" height="89.45" rx="4.0" fill="#16ceaf"/>
+<text class="puzzle-text" x="136.08" y="43.73" text-anchor="middle" dominant-baseline="middle">Python</text>
+<text class="puzzle-percent" x="136.08" y="55.73" text-anchor="middle" dominant-baseline="middle">79.4%</text>
+<rect class="puzzle-rect delay-2" x="273.17" y="1.00" width="129.24" height="47.39" rx="4.0" fill="#5ba8eb"/>
 <text class="puzzle-text" x="337.79" y="22.69" text-anchor="middle" dominant-baseline="middle">TypeScript</text>
 <text class="puzzle-percent" x="337.79" y="34.69" text-anchor="middle" dominant-baseline="middle">5.4%</text>
-<rect class="puzzle-rect delay-3" x="273.16" y="50.39" width="129.25" height="40.06" rx="4.0" fill="#2e1ad6"/>
+<rect class="puzzle-rect delay-3" x="273.17" y="50.39" width="129.24" height="40.07" rx="4.0" fill="#2e1ad6"/>
 <text class="puzzle-text" x="337.79" y="68.42" text-anchor="middle" dominant-baseline="middle">JavaScript</text>
 <text class="puzzle-percent" x="337.79" y="80.42" text-anchor="middle" dominant-baseline="middle">3.9%</text>
 <rect class="puzzle-rect delay-4" x="1.00" y="92.45" width="227.12" height="21.98" rx="4.0" fill="#56dee9"/>
