@@ -90,7 +90,7 @@
     </g>
 
     <g class="">
-      <rect x="4" y="46" width="42" height="45" rx="3" ry="3"
+      <rect x="4" y="44" width="42" height="47" rx="3" ry="3"
             fill="url(#battery-gradient)"
             class="animate-fill delay-3"/>
     </g>
@@ -99,7 +99,7 @@
 
 <g transform="translate(40, 170)">
   <g class="animate-fade delay-4">
-    <text font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="600" font-size="11" fill="#8b949e" text-anchor="middle" x="25">52%</text>
+    <text font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="600" font-size="11" fill="#8b949e" text-anchor="middle" x="25">55%</text>
   </g>
 </g>
 
@@ -120,16 +120,17 @@
   <text x="115" y="81" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="9" fill="#c9d1d9" text-anchor="middle" class="animate-fade delay-7">4</text>
   <g class="animate-fill delay-8" style="transform-origin: 133px bottom;"><rect x="126" y="71" width="14" height="29" rx="2" fill="#58a6ff"/></g>
   <text x="133" y="66" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="9" fill="#c9d1d9" text-anchor="middle" class="animate-fade delay-8">8</text>
-  <g class="animate-fill delay-9" style="transform-origin: 151px bottom;"><rect x="144" y="30" width="14" height="70" rx="2" fill="#58a6ff"/></g>
-  <text x="151" y="25" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="9" fill="#c9d1d9" text-anchor="middle" class="animate-fade delay-9">19</text>
-  <g class="animate-fill delay-10" style="transform-origin: 169px bottom;"><rect x="162" y="96" width="14" height="4" rx="2" fill="#58a6ff"/></g>
+  <g class="animate-fill delay-9" style="transform-origin: 151px bottom;"><rect x="144" y="12" width="14" height="88" rx="2" fill="#58a6ff"/></g>
+  <text x="151" y="7" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="9" fill="#c9d1d9" text-anchor="middle" class="animate-fade delay-9">24</text>
+  <g class="animate-fill delay-10" style="transform-origin: 169px bottom;"><rect x="162" y="45" width="14" height="55" rx="2" fill="#58a6ff"/></g>
+  <text x="169" y="40" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="9" fill="#c9d1d9" text-anchor="middle" class="animate-fade delay-10">15</text>
 </g>
 
 <g transform="translate(380, 55)">
   <g class="animate-count delay-5">
-    <text font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="700" font-size="42" fill="#58a6ff">18</text>
+    <text font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="700" font-size="42" fill="#58a6ff">19</text>
     <text y="25" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" fill="#c9d1d9">Current Streak</text>
-    <text y="42" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="10" fill="#8b949e">Nov 30 - Dec 17, 2026</text>
+    <text y="42" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="10" fill="#8b949e">Nov 30 - Dec 18, 2026</text>
   </g>
 </g>
 
