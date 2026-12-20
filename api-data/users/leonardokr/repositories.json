@@ -1,6 +1,6 @@
 {
   "username": "leonardokr",
-  "repositories_count": 32,
+  "repositories_count": 33,
   "repositories": [
     "leonardokr/aokode.github.io",
     "leonardokr/ebook-image-extractor",
@@ -29,6 +29,7 @@
     "leonardokr/private-repo",
     "leonardokr/qt-ui-compiler",
     "leonardokr/sacred-gold-gamefix",
+    "leonardokr/sacred-gold-interactive-map",
     "leonardokr/sacred-gold-language-loader",
     "leonardokr/sacred-gold-mod-loader",
     "leonardokr/sacred-gold-pt-translation",

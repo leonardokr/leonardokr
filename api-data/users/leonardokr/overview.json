@@ -1,8 +1,8 @@
 {
   "username": "leonardokr",
   "name": "Leonardo Klein",
-  "total_contributions": 5940,
-  "repositories_count": 32,
+  "total_contributions": 5968,
+  "repositories_count": 33,
   "total_stars": 29,
   "total_forks": 5,
   "total_followers": 174,
@@ -12,10 +12,10 @@
   "total_clones": 790,
   "clones_from_date": "2026-11-30",
   "total_pull_requests": 148,
-  "total_issues": 237,
-  "lines_added": 1214079,
-  "lines_deleted": 570938,
-  "avg_contribution_percent": "91.11%",
+  "total_issues": 250,
+  "lines_added": 1238513,
+  "lines_deleted": 571547,
+  "avg_contribution_percent": "91.40%",
   "collaborators_count": 7,
   "contributors_count": 6
 }

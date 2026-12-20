@@ -861,6 +861,97 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-20T04:46:08+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "af3b50d6f5071103575cf2acd70ebc45e8f73dd8",
+      "description": "fix(image): parse lossy VP8 WebP, top-down BMP, and padded JPEG dimensions",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:20:18+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "47319ded36a30876cf241992c8fe5dbe5920f18d",
+      "description": "fix(cache): make hash cache thread-safe, resilient, and atomic on save",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:20:49+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "d0dd7203d9319a2e487c06d7e87d7adc3dd5bf4a",
+      "description": "fix(export): filter comic archives to image files and close PIL handles",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:21:18+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "c17feddfcf9c53f30c47ce84eead20131f2c4424",
+      "description": "fix(core): fix debug-order output, aspect ratio filter, output paths, and docstrings",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:22:31+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "bc7da93e9ee9c0743353beaf9891bec65b7ec831",
+      "description": "fix(epub): fix URI decoding, SVG refs, cover detection, dry-run dedup, and directory extraction",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:24:12+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "12d3808bd7cc39c9a61044a96112e790f85f0048",
+      "description": "fix(mobi): fix DRM checks, EXTH parsing, cover classification, thread safety, and docstrings",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:25:31+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "1d3fd2f7ea2337e48056138255e2e89436469439",
+      "description": "fix(cli): fix legacy fallback, inspect debug-order, verify checks, and add output-dir",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:26:19+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "f745e0c307aa001f00682014206344a2d1bb88f6",
+      "description": "fix(packaging): fix setup.py metadata, CLI module packaging, batch runner, and gitignore",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:26:47+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "d200acc1981a048f79e729d597504121511e1c7f",
+      "description": "docs(project): remove inline comments from examples and update README",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:27:27+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "0057539da73f576302efcd69694d7f8fecc12d02",
+      "description": "ci(tests): add GitHub Actions workflow to run unit tests",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:27:44+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "dd7514be5e99abc6cbaa57d28c875805a483e9e6",
+      "description": "fix(tests): add project root to sys.path for direct test execution",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:28:20+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "0898b14abab1d958ca22d9f6b85fb379d4d85c6e",
+      "description": "chore(license): update project license and package classifier",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:30:54+00:00"
+    },
+    {
+      "repo": "leonardokr/ebook-image-extractor",
+      "sha": "845992e23cb8a152d73ca381af27758f96f10f07",
+      "description": "ci(tests): update Python matrix to 3.10-3.13 and upgrade actions to v7",
+      "is_private": false,
+      "timestamp": "2026-12-20T17:39:04+00:00"
     }
   ]
 }
