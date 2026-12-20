@@ -2,88 +2,88 @@
   "username": "leonardokr",
   "languages": {
     "Python": {
-      "size": 19102373,
+      "size": 19110368,
       "occurrences": 11,
       "color": "#3572A5",
-      "prop": 78.99841216374791
+      "prop": 79.0035638974804
     },
     "Shell": {
       "size": 103178,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.4266955822834777
+      "prop": 0.4265448847355652
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.010309873099233459
+      "prop": 0.010306231925854
     },
     "PowerShell": {
       "size": 1036636,
       "occurrences": 8,
       "color": "#012456",
-      "prop": 4.287037950299629
+      "prop": 4.285523882346404
     },
     "C": {
       "size": 43686,
       "occurrences": 4,
       "color": "#555555",
-      "prop": 0.18066470766671194
+      "prop": 0.18060090168987478
     },
     "Batchfile": {
       "size": 7004,
       "occurrences": 7,
       "color": "#C1F12E",
-      "prop": 0.028965243155648277
+      "prop": 0.02895501340099535
     },
     "JavaScript": {
-      "size": 949264,
+      "size": 949631,
       "occurrences": 5,
       "color": "#f1e05a",
-      "prop": 3.9257085349662053
+      "prop": 3.9258392819818124
     },
     "HTML": {
-      "size": 632138,
+      "size": 631764,
       "occurrences": 4,
       "color": "#e34c26",
-      "prop": 2.6142248540726998
+      "prop": 2.6117554377878966
     },
     "CSS": {
-      "size": 349374,
+      "size": 349929,
       "occurrences": 4,
       "color": "#663399",
-      "prop": 1.4448462110596032
+      "prop": 1.4466303375780842
     },
     "Kotlin": {
       "size": 67785,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.2803268142926354
+      "prop": 0.28022781030646343
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.285930042155512
+      "prop": 2.2851227123720426
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 5.317739908741288
+      "prop": 5.315861824228682
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04687208251372323
+      "prop": 0.046855528538960786
     },
     "C++": {
       "size": 36819,
       "occurrences": 1,
       "color": "#f34b7d",
-      "prop": 0.1522660319457187
+      "prop": 0.15221225562696286
     }
   }
 }
