@@ -2,20 +2,20 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6027,
+    "total_contributions": 6029,
     "repositories_count": 33,
     "total_stars": 29,
     "total_forks": 5,
-    "total_followers": 180,
+    "total_followers": 179,
     "total_following": 220,
-    "total_views": 158,
+    "total_views": 229,
     "views_from_date": "2026-11-30",
-    "total_clones": 790,
+    "total_clones": 890,
     "clones_from_date": "2026-11-30",
     "total_pull_requests": 148,
     "total_issues": 250,
-    "lines_added": 1253891,
-    "lines_deleted": 577874,
+    "lines_added": 1253895,
+    "lines_deleted": 577878,
     "avg_contribution_percent": "91.41%",
     "collaborators_count": 7,
     "contributors_count": 6
@@ -25,95 +25,95 @@
       "size": 19534727,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 79.08335943842621
+      "prop": 79.08333062431525
     },
     "JavaScript": {
       "size": 999619,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 4.046804886419973
+      "prop": 4.046803411962061
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.24630954683690887
+      "prop": 0.24630945709374838
     },
     "CSS": {
       "size": 360127,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.4579191705357395
+      "prop": 1.45791863934125
     },
     "HTML": {
       "size": 641371,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.596492560473605
+      "prop": 2.59649161443862
     },
     "Batchfile": {
       "size": 7886,
       "occurrences": 8,
       "color": "#C1F12E",
-      "prop": 0.03192526686098194
+      "prop": 0.03192525522897505
     },
     "Shell": {
-      "size": 103178,
+      "size": 103187,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.4177003784152162
+      "prop": 0.41773666133809895
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.010092529835712398
+      "prop": 0.0100925261584878
     },
     "PowerShell": {
       "size": 1036636,
       "occurrences": 8,
       "color": "#012456",
-      "prop": 4.19666255867371
+      "prop": 4.196661029614986
     },
     "Kotlin": {
       "size": 67785,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.2744172221876313
+      "prop": 0.27441712220340775
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.2377401671918857
+      "prop": 2.2377393518687385
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 5.205636206280785
+      "prop": 5.205634309601377
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04588396837463471
+      "prop": 0.04588395165675922
     },
     "C++": {
       "size": 36819,
       "occurrences": 1,
       "color": "#f34b7d",
-      "prop": 0.14905609948700152
+      "prop": 0.14905604517824403
     }
   },
   "streak": {
-    "current_streak": 21,
-    "current_streak_range": "Nov 30 - Dec 20, 2026",
+    "current_streak": 22,
+    "current_streak_range": "Nov 30 - Dec 21, 2026",
     "longest_streak": 34,
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6027,
+    "total": 6029,
     "recent": [
       3,
       3,
@@ -124,7 +124,7 @@
       26,
       32,
       102,
-      0
+      2
     ]
   },
   "repositories": {
@@ -171,7 +171,14 @@
       "sha": "private",
       "description": "Private commit",
       "is_private": true,
-      "timestamp": "2026-12-21T00:45:39+00:00"
+      "timestamp": "2026-12-21T12:23:27+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-21T12:23:27+00:00"
     }
   ]
 }
