@@ -47,7 +47,7 @@
   <g class="animate-fade delay-2">
     <rect x="0" y="0" width="455" height="8" rx="4" ry="4" fill="#30363d" opacity="0.3"/>
     <g clip-path="url(#progress-clip)" class="progress-animate">
-      <rect x="0.00" y="0" width="358.80" height="8" fill="#3572A5"/><rect x="358.80" y="0" width="23.94" height="8" fill="#3178c6"/><rect x="382.74" y="0" width="19.30" height="8" fill="#012456"/><rect x="402.04" y="0" width="18.61" height="8" fill="#f1e05a"/><rect x="420.66" y="0" width="11.94" height="8" fill="#e34c26"/><rect x="432.60" y="0" width="10.29" height="8" fill="#b07219"/><rect x="442.89" y="0" width="6.71" height="8" fill="#663399"/><rect x="449.59" y="0" width="1.92" height="8" fill="#89e051"/><rect x="451.52" y="0" width="1.26" height="8" fill="#A97BFF"/><rect x="452.78" y="0" width="1.13" height="8" fill="#555555"/><rect x="453.91" y="0" width="0.69" height="8" fill="#f34b7d"/><rect x="454.60" y="0" width="0.21" height="8" fill="#3D6117"/><rect x="454.81" y="0" width="0.15" height="8" fill="#C1F12E"/><rect x="454.95" y="0" width="0.05" height="8" fill="#384d54"/>
+      <rect x="0.00" y="0" width="359.83" height="8" fill="#3572A5"/><rect x="359.83" y="0" width="23.69" height="8" fill="#3178c6"/><rect x="383.51" y="0" width="19.09" height="8" fill="#012456"/><rect x="402.61" y="0" width="18.41" height="8" fill="#f1e05a"/><rect x="421.02" y="0" width="11.81" height="8" fill="#e34c26"/><rect x="432.84" y="0" width="10.18" height="8" fill="#b07219"/><rect x="443.02" y="0" width="6.63" height="8" fill="#663399"/><rect x="449.65" y="0" width="1.90" height="8" fill="#89e051"/><rect x="451.55" y="0" width="1.25" height="8" fill="#A97BFF"/><rect x="452.80" y="0" width="1.12" height="8" fill="#555555"/><rect x="453.92" y="0" width="0.68" height="8" fill="#f34b7d"/><rect x="454.60" y="0" width="0.21" height="8" fill="#3D6117"/><rect x="454.81" y="0" width="0.15" height="8" fill="#C1F12E"/><rect x="454.95" y="0" width="0.05" height="8" fill="#384d54"/>
     </g>
   </g>
 </g>
@@ -58,11 +58,11 @@
       <li style="display: flex; align-items: center;">
                 <span style="width: 10px; height: 10px; border-radius: 50%; background-color: #3572A5; margin-right: 6px;"></span>
                 <span style="color: #c9d1d9;">Python</span>
-                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">78.9%</span>
+                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">79.1%</span>
             </li><li style="display: flex; align-items: center;">
                 <span style="width: 10px; height: 10px; border-radius: 50%; background-color: #3178c6; margin-right: 6px;"></span>
                 <span style="color: #c9d1d9;">TypeScript</span>
-                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">5.3%</span>
+                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">5.2%</span>
             </li><li style="display: flex; align-items: center;">
                 <span style="width: 10px; height: 10px; border-radius: 50%; background-color: #012456; margin-right: 6px;"></span>
                 <span style="color: #c9d1d9;">PowerShell</span>
@@ -70,7 +70,7 @@
             </li><li style="display: flex; align-items: center;">
                 <span style="width: 10px; height: 10px; border-radius: 50%; background-color: #f1e05a; margin-right: 6px;"></span>
                 <span style="color: #c9d1d9;">JavaScript</span>
-                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">4.1%</span>
+                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">4.0%</span>
             </li><li style="display: flex; align-items: center;">
                 <span style="width: 10px; height: 10px; border-radius: 50%; background-color: #e34c26; margin-right: 6px;"></span>
                 <span style="color: #c9d1d9;">HTML</span>
@@ -78,7 +78,7 @@
             </li><li style="display: flex; align-items: center;">
                 <span style="width: 10px; height: 10px; border-radius: 50%; background-color: #b07219; margin-right: 6px;"></span>
                 <span style="color: #c9d1d9;">Java</span>
-                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">2.3%</span>
+                <span style="color: #8b949e; margin-left: 4px; font-size: 11px;">2.2%</span>
             </li><li style="display: flex; align-items: center;">
                 <span style="width: 10px; height: 10px; border-radius: 50%; background-color: #663399; margin-right: 6px;"></span>
                 <span style="color: #c9d1d9;">CSS</span>
