@@ -4,13 +4,13 @@
     "name": "Leonardo Klein",
     "total_contributions": 6042,
     "repositories_count": 33,
-    "total_stars": 29,
+    "total_stars": 30,
     "total_forks": 5,
-    "total_followers": 179,
+    "total_followers": 180,
     "total_following": 220,
-    "total_views": 231,
+    "total_views": 254,
     "views_from_date": "2026-11-30",
-    "total_clones": 924,
+    "total_clones": 966,
     "clones_from_date": "2026-11-30",
     "total_pull_requests": 148,
     "total_issues": 250,
@@ -26,6 +26,12 @@
       "occurrences": 12,
       "color": "#3572A5",
       "prop": 79.06401607750932
+    },
+    "Batchfile": {
+      "size": 7886,
+      "occurrences": 8,
+      "color": "#C1F12E",
+      "prop": 0.03188236498903948
     },
     "JavaScript": {
       "size": 999663,
@@ -50,12 +56,6 @@
       "occurrences": 5,
       "color": "#e34c26",
       "prop": 2.614568203174838
-    },
-    "Batchfile": {
-      "size": 7886,
-      "occurrences": 8,
-      "color": "#C1F12E",
-      "prop": 0.03188236498903948
     },
     "Shell": {
       "size": 105089,
@@ -166,13 +166,6 @@
     ]
   },
   "weekly_commits": [
-    {
-      "repo": "leonardokr/private-repo",
-      "sha": "private",
-      "description": "Private commit",
-      "is_private": true,
-      "timestamp": "2026-12-21T00:45:39+00:00"
-    },
     {
       "repo": "leonardokr/private-repo",
       "sha": "private",

@@ -7,6 +7,12 @@
       "color": "#3572A5",
       "prop": 79.06401607750932
     },
+    "Batchfile": {
+      "size": 7886,
+      "occurrences": 8,
+      "color": "#C1F12E",
+      "prop": 0.03188236498903948
+    },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
@@ -30,12 +36,6 @@
       "occurrences": 5,
       "color": "#e34c26",
       "prop": 2.614568203174838
-    },
-    "Batchfile": {
-      "size": 7886,
-      "occurrences": 8,
-      "color": "#C1F12E",
-      "prop": 0.03188236498903948
     },
     "Shell": {
       "size": 105089,
