@@ -2,7 +2,7 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6139,
+    "total_contributions": 6142,
     "repositories_count": 33,
     "total_stars": 30,
     "total_forks": 5,
@@ -12,98 +12,98 @@
     "views_from_date": "2026-11-30",
     "total_clones": 998,
     "clones_from_date": "2026-11-30",
-    "total_pull_requests": 150,
+    "total_pull_requests": 151,
     "total_issues": 250,
-    "lines_added": 1271513,
-    "lines_deleted": 581630,
-    "avg_contribution_percent": "91.40%",
+    "lines_added": 1271876,
+    "lines_deleted": 581635,
+    "avg_contribution_percent": "91.39%",
     "collaborators_count": 7,
     "contributors_count": 6
   },
   "languages": {
     "Python": {
-      "size": 20169808,
+      "size": 20182162,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 79.57079177360367
+      "prop": 79.58074352312504
     },
     "Batchfile": {
       "size": 7886,
       "occurrences": 8,
       "color": "#C1F12E",
-      "prop": 0.031110621574912296
+      "prop": 0.031095466552263532
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.9437151021356263
+      "prop": 3.941793986816563
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.2400244024677674
+      "prop": 0.23990747856617012
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.4382646285409142
+      "prop": 1.4375640018122593
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.5512800565056626
+      "prop": 2.5500372427950273
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.4145807900945927
+      "prop": 0.41437883394760616
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.009834996143324417
+      "prop": 0.009830205188282143
     },
     "PowerShell": {
       "size": 1036636,
       "occurrences": 8,
       "color": "#012456",
-      "prop": 4.089575235471822
+      "prop": 4.08758306681109
     },
     "Kotlin": {
       "size": 67785,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.267414847001703
+      "prop": 0.2672845802999218
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.1806391729671657
+      "prop": 2.1795769108077447
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 5.072802641728093
+      "prop": 5.070331510164779
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04471313529419933
+      "prop": 0.044691354032888014
     },
     "C++": {
       "size": 36819,
       "occurrences": 1,
       "color": "#f34b7d",
-      "prop": 0.1452525964705422
+      "prop": 0.1451818390803691
     }
   },
   "streak": {
@@ -113,9 +113,8 @@
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6139,
+    "total": 6142,
     "recent": [
-      8,
       24,
       26,
       32,
@@ -124,7 +123,8 @@
       3,
       44,
       39,
-      11
+      14,
+      0
     ]
   },
   "repositories": {
@@ -928,6 +928,27 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-25T20:55:33+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-26T01:13:59+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-26T01:13:59+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-26T01:21:21+00:00"
     }
   ]
 }
