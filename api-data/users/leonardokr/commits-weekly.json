@@ -784,6 +784,48 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-26T01:21:21+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "4785efe09ae9c3a6486eb3cf8cea5668b1fe6ac6",
+      "description": "Initial release: RDR Easy Gambling ASI mod (Poker, Blackjack, Liar's Dice)",
+      "is_private": false,
+      "timestamp": "2026-12-26T22:47:25+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "4f18adb4475329913cde785c709753085448388f",
+      "description": "feat: add CI build, packaging, and release-please workflow",
+      "is_private": false,
+      "timestamp": "2026-12-26T22:55:41+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "047c19e31af784f4e68176abbf1df5ff0f5a830a",
+      "description": "Merge pull request #1 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
+      "is_private": false,
+      "timestamp": "2026-12-26T23:03:33+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "e2eadead004f9b18a8f32a4ee5c2fb5f83e438bb",
+      "description": "fix(ci): trigger release workflow only on main pushes",
+      "is_private": false,
+      "timestamp": "2026-12-27T01:10:30+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "c1b5239f3d96b3745b211181150e5a01272dc512",
+      "description": "feat(blackjack): add exact deterministic full-table oracle and pre-bet advisor",
+      "is_private": false,
+      "timestamp": "2026-12-27T01:10:31+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "fdf15e094671bc99d04316d8a50230c928eecf21",
+      "description": "Merge pull request #2 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
+      "is_private": false,
+      "timestamp": "2026-12-27T01:12:14+00:00"
     }
   ]
 }

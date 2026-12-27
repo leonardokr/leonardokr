@@ -2,9 +2,9 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6142,
-    "repositories_count": 33,
-    "total_stars": 30,
+    "total_contributions": 6149,
+    "repositories_count": 34,
+    "total_stars": 31,
     "total_forks": 5,
     "total_followers": 179,
     "total_following": 220,
@@ -12,11 +12,11 @@
     "views_from_date": "2026-11-30",
     "total_clones": 1137,
     "clones_from_date": "2026-11-30",
-    "total_pull_requests": 151,
+    "total_pull_requests": 153,
     "total_issues": 250,
-    "lines_added": 1271876,
-    "lines_deleted": 581635,
-    "avg_contribution_percent": "91.39%",
+    "lines_added": 1278534,
+    "lines_deleted": 581735,
+    "avg_contribution_percent": "91.66%",
     "collaborators_count": 7,
     "contributors_count": 6
   },
@@ -25,97 +25,102 @@
       "size": 20182162,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 79.58074352312504
-    },
-    "Batchfile": {
-      "size": 7886,
-      "occurrences": 8,
-      "color": "#C1F12E",
-      "prop": 0.031095466552263532
+      "prop": 78.91557528433447
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.941793986816563
+      "prop": 3.9088468686092024
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.23990747856617012
+      "prop": 0.23790223423285758
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.4375640018122593
+      "prop": 1.4255482568857705
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.5500372427950273
+      "prop": 2.528722993812829
+    },
+    "Batchfile": {
+      "size": 7886,
+      "occurrences": 8,
+      "color": "#C1F12E",
+      "prop": 0.030835557988894428
+    },
+    "C++": {
+      "size": 248465,
+      "occurrences": 2,
+      "color": "#f34b7d",
+      "prop": 0.9715390458674429
+    },
+    "CMake": {
+      "size": 2115,
+      "occurrences": 1,
+      "color": "#DA3434",
+      "prop": 0.008269998116473715
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.41437883394760616
+      "prop": 0.4109152870270006
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.009830205188282143
+      "prop": 0.009748040333034974
     },
     "PowerShell": {
       "size": 1036636,
       "occurrences": 8,
       "color": "#012456",
-      "prop": 4.08758306681109
+      "prop": 4.053417384146027
     },
     "Kotlin": {
       "size": 67785,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.2672845802999218
+      "prop": 0.26505050700953703
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.1795769108077447
+      "prop": 2.161359120034663
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 5.070331510164779
+      "prop": 5.027951616092532
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.044691354032888014
-    },
-    "C++": {
-      "size": 36819,
-      "occurrences": 1,
-      "color": "#f34b7d",
-      "prop": 0.1451818390803691
+      "prop": 0.04431780550927333
     }
   },
   "streak": {
-    "current_streak": 26,
-    "current_streak_range": "Nov 30 - Dec 25, 2026",
+    "current_streak": 27,
+    "current_streak_range": "Nov 30 - Dec 26, 2026",
     "longest_streak": 34,
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6142,
+    "total": 6149,
     "recent": [
-      24,
       26,
       32,
       102,
@@ -124,11 +129,12 @@
       44,
       39,
       14,
+      7,
       0
     ]
   },
   "repositories": {
-    "count": 33,
+    "count": 34,
     "list": [
       "leonardokr/aokode.github.io",
       "leonardokr/ebook-image-extractor",
@@ -156,6 +162,7 @@
       "leonardokr/private-repo",
       "leonardokr/private-repo",
       "leonardokr/qt-ui-compiler",
+      "leonardokr/rdr-easy-gambling-mod",
       "leonardokr/sacred-gold-gamefix",
       "leonardokr/sacred-gold-interactive-map",
       "leonardokr/sacred-gold-language-loader",
@@ -949,6 +956,48 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-26T01:21:21+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "4785efe09ae9c3a6486eb3cf8cea5668b1fe6ac6",
+      "description": "Initial release: RDR Easy Gambling ASI mod (Poker, Blackjack, Liar's Dice)",
+      "is_private": false,
+      "timestamp": "2026-12-26T22:47:25+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "4f18adb4475329913cde785c709753085448388f",
+      "description": "feat: add CI build, packaging, and release-please workflow",
+      "is_private": false,
+      "timestamp": "2026-12-26T22:55:41+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "047c19e31af784f4e68176abbf1df5ff0f5a830a",
+      "description": "Merge pull request #1 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
+      "is_private": false,
+      "timestamp": "2026-12-26T23:03:33+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "e2eadead004f9b18a8f32a4ee5c2fb5f83e438bb",
+      "description": "fix(ci): trigger release workflow only on main pushes",
+      "is_private": false,
+      "timestamp": "2026-12-27T01:10:30+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "c1b5239f3d96b3745b211181150e5a01272dc512",
+      "description": "feat(blackjack): add exact deterministic full-table oracle and pre-bet advisor",
+      "is_private": false,
+      "timestamp": "2026-12-27T01:10:31+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "fdf15e094671bc99d04316d8a50230c928eecf21",
+      "description": "Merge pull request #2 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
+      "is_private": false,
+      "timestamp": "2026-12-27T01:12:14+00:00"
     }
   ]
 }
