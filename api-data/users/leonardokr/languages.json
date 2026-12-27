@@ -1,6 +1,18 @@
 {
   "username": "leonardokr",
   "languages": {
+    "C++": {
+      "size": 248465,
+      "occurrences": 2,
+      "color": "#f34b7d",
+      "prop": 0.9715390458674429
+    },
+    "CMake": {
+      "size": 2115,
+      "occurrences": 1,
+      "color": "#DA3434",
+      "prop": 0.008269998116473715
+    },
     "Python": {
       "size": 20182162,
       "occurrences": 12,
@@ -36,18 +48,6 @@
       "occurrences": 8,
       "color": "#C1F12E",
       "prop": 0.030835557988894428
-    },
-    "C++": {
-      "size": 248465,
-      "occurrences": 2,
-      "color": "#f34b7d",
-      "prop": 0.9715390458674429
-    },
-    "CMake": {
-      "size": 2115,
-      "occurrences": 1,
-      "color": "#DA3434",
-      "prop": 0.008269998116473715
     },
     "Shell": {
       "size": 105089,
