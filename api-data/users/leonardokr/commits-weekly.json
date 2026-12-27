@@ -826,6 +826,27 @@
       "description": "Merge pull request #2 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
       "is_private": false,
       "timestamp": "2026-12-27T01:12:14+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-27T17:22:54+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "c4ab96259a18d7431bce56a9409d885bb95a4ffd",
+      "description": "feat: initial release of RDR Animal Tracker ASI mod",
+      "is_private": false,
+      "timestamp": "2026-12-27T19:36:42+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "649928ff4e52d6db8b3600e0cb28ac3b1189e170",
+      "description": "chore(ci): add GitHub Actions CI, packaging, and release-please workflow",
+      "is_private": false,
+      "timestamp": "2026-12-27T19:38:36+00:00"
     }
   ]
 }

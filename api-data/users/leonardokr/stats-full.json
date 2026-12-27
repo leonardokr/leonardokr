@@ -2,8 +2,8 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6149,
-    "repositories_count": 34,
+    "total_contributions": 6153,
+    "repositories_count": 35,
     "total_stars": 32,
     "total_forks": 5,
     "total_followers": 180,
@@ -12,114 +12,114 @@
     "views_from_date": "2026-11-30",
     "total_clones": 1199,
     "clones_from_date": "2026-11-30",
-    "total_pull_requests": 153,
+    "total_pull_requests": 155,
     "total_issues": 250,
-    "lines_added": 1278534,
-    "lines_deleted": 581735,
-    "avg_contribution_percent": "91.66%",
+    "lines_added": 1283354,
+    "lines_deleted": 581923,
+    "avg_contribution_percent": "91.92%",
     "collaborators_count": 7,
     "contributors_count": 6
   },
   "languages": {
     "C++": {
-      "size": 248465,
-      "occurrences": 2,
+      "size": 381688,
+      "occurrences": 3,
       "color": "#f34b7d",
-      "prop": 0.9715390458674429
+      "prop": 1.4838106965005573
     },
     "CMake": {
-      "size": 2115,
-      "occurrences": 1,
+      "size": 4236,
+      "occurrences": 2,
       "color": "#DA3434",
-      "prop": 0.008269998116473715
+      "prop": 0.016467434423865463
     },
     "Python": {
-      "size": 20182162,
+      "size": 20195944,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 78.91557528433447
+      "prop": 78.51165803778545
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.9088468686092024
+      "prop": 3.886186236653594
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.23790223423285758
+      "prop": 0.23652305127875886
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.4255482568857705
+      "prop": 1.4172839719265231
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.528722993812829
+      "prop": 2.514063309510367
     },
     "Batchfile": {
       "size": 7886,
       "occurrences": 8,
       "color": "#C1F12E",
-      "prop": 0.030835557988894428
+      "prop": 0.03065679600250308
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.4109152870270006
+      "prop": 0.408533101078753
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.009748040333034974
+      "prop": 0.009691528333025638
     },
     "PowerShell": {
       "size": 1036636,
       "occurrences": 8,
       "color": "#012456",
-      "prop": 4.053417384146027
+      "prop": 4.029918638200708
     },
     "Kotlin": {
       "size": 67785,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.26505050700953703
+      "prop": 0.2635139382487537
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.161359120034663
+      "prop": 2.148829142476235
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 5.027951616092532
+      "prop": 4.99880323425699
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04431780550927333
+      "prop": 0.04406088332391198
     }
   },
   "streak": {
-    "current_streak": 27,
-    "current_streak_range": "Nov 30 - Dec 26, 2026",
+    "current_streak": 28,
+    "current_streak_range": "Nov 30 - Dec 27, 2026",
     "longest_streak": 34,
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6149,
+    "total": 6153,
     "recent": [
       26,
       32,
@@ -130,11 +130,11 @@
       39,
       14,
       7,
-      0
+      4
     ]
   },
   "repositories": {
-    "count": 34,
+    "count": 35,
     "list": [
       "leonardokr/aokode.github.io",
       "leonardokr/ebook-image-extractor",
@@ -162,6 +162,7 @@
       "leonardokr/private-repo",
       "leonardokr/private-repo",
       "leonardokr/qt-ui-compiler",
+      "leonardokr/rdr-animal-tracker-mod",
       "leonardokr/rdr-easy-gambling-mod",
       "leonardokr/sacred-gold-gamefix",
       "leonardokr/sacred-gold-interactive-map",
@@ -998,6 +999,27 @@
       "description": "Merge pull request #2 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
       "is_private": false,
       "timestamp": "2026-12-27T01:12:14+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-27T17:22:54+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "c4ab96259a18d7431bce56a9409d885bb95a4ffd",
+      "description": "feat: initial release of RDR Animal Tracker ASI mod",
+      "is_private": false,
+      "timestamp": "2026-12-27T19:36:42+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "649928ff4e52d6db8b3600e0cb28ac3b1189e170",
+      "description": "chore(ci): add GitHub Actions CI, packaging, and release-please workflow",
+      "is_private": false,
+      "timestamp": "2026-12-27T19:38:36+00:00"
     }
   ]
 }
