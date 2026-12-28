@@ -64,34 +64,34 @@
 <g transform="translate(20, 50)">
     <g class="animate-fade delay-2">
     <g clip-path="url(#treemap-clip)">
-      <rect class="puzzle-rect delay-1" x="1.00" y="1.00" width="259.29" height="89.32" rx="4.0" fill="#16ceaf"/>
-<text class="puzzle-text" x="130.65" y="43.66" text-anchor="middle" dominant-baseline="middle">Python</text>
-<text class="puzzle-percent" x="130.65" y="55.66" text-anchor="middle" dominant-baseline="middle">78.5%</text>
-<rect class="puzzle-rect delay-2" x="262.29" y="1.00" width="123.09" height="46.12" rx="4.0" fill="#5ba8eb"/>
-<text class="puzzle-text" x="323.84" y="22.06" text-anchor="middle" dominant-baseline="middle">TypeScript</text>
-<text class="puzzle-percent" x="323.84" y="34.06" text-anchor="middle" dominant-baseline="middle">5.0%</text>
-<rect class="puzzle-rect delay-3" x="262.29" y="49.12" width="123.09" height="41.20" rx="4.0" fill="#2e1ad5"/>
-<text class="puzzle-text" x="323.84" y="67.72" text-anchor="middle" dominant-baseline="middle">PowerShell</text>
-<text class="puzzle-percent" x="323.84" y="79.72" text-anchor="middle" dominant-baseline="middle">4.0%</text>
-<rect class="puzzle-rect delay-4" x="1.00" y="92.32" width="217.20" height="22.21" rx="4.0" fill="#57dee9"/>
-<text class="puzzle-percent" x="109.60" y="103.42" text-anchor="middle" dominant-baseline="middle">3.9%</text>
-<rect class="puzzle-rect delay-5" x="1.00" y="116.53" width="217.20" height="17.47" rx="4.0" fill="#1d54dc"/>
-<rect class="puzzle-rect delay-6" x="220.20" y="92.32" width="165.18" height="21.60" rx="4.0" fill="#8652e6"/>
-<text class="puzzle-percent" x="302.79" y="103.12" text-anchor="middle" dominant-baseline="middle">2.1%</text>
-<rect class="puzzle-rect delay-7" x="220.20" y="115.92" width="165.18" height="18.08" rx="4.0" fill="#24a3df"/>
-<text class="puzzle-percent" x="302.79" y="124.96" text-anchor="middle" dominant-baseline="middle">1.6%</text>
-<rect class="puzzle-rect delay-8" x="387.38" y="1.00" width="42.37" height="70.22" rx="4.0" fill="#4d54e4"/>
-<text class="puzzle-text" x="408.57" y="34.11" text-anchor="middle" dominant-baseline="middle">CSS</text>
-<text class="puzzle-percent" x="408.57" y="46.11" text-anchor="middle" dominant-baseline="middle">1.4%</text>
-<rect class="puzzle-rect delay-8" x="387.38" y="73.22" width="42.37" height="36.78" rx="4.0" fill="#2fded1"/>
-<text class="puzzle-text" x="408.57" y="89.61" text-anchor="middle" dominant-baseline="middle">Shell</text>
-<text class="puzzle-percent" x="408.57" y="101.61" text-anchor="middle" dominant-baseline="middle">0.4%</text>
+      <rect class="puzzle-rect delay-1" x="1.00" y="1.00" width="259.35" height="89.33" rx="4.0" fill="#16ceaf"/>
+<text class="puzzle-text" x="130.67" y="43.66" text-anchor="middle" dominant-baseline="middle">Python</text>
+<text class="puzzle-percent" x="130.67" y="55.66" text-anchor="middle" dominant-baseline="middle">78.5%</text>
+<rect class="puzzle-rect delay-2" x="262.35" y="1.00" width="123.05" height="46.12" rx="4.0" fill="#5ba8eb"/>
+<text class="puzzle-text" x="323.87" y="22.06" text-anchor="middle" dominant-baseline="middle">TypeScript</text>
+<text class="puzzle-percent" x="323.87" y="34.06" text-anchor="middle" dominant-baseline="middle">5.0%</text>
+<rect class="puzzle-rect delay-3" x="262.35" y="49.12" width="123.05" height="41.21" rx="4.0" fill="#2e1ad5"/>
+<text class="puzzle-text" x="323.87" y="67.73" text-anchor="middle" dominant-baseline="middle">PowerShell</text>
+<text class="puzzle-percent" x="323.87" y="79.73" text-anchor="middle" dominant-baseline="middle">4.0%</text>
+<rect class="puzzle-rect delay-4" x="1.00" y="92.33" width="217.21" height="22.20" rx="4.0" fill="#57dee9"/>
+<text class="puzzle-percent" x="109.61" y="103.43" text-anchor="middle" dominant-baseline="middle">3.9%</text>
+<rect class="puzzle-rect delay-5" x="1.00" y="116.53" width="217.21" height="17.47" rx="4.0" fill="#1d54dc"/>
+<rect class="puzzle-rect delay-6" x="220.21" y="92.33" width="165.18" height="21.60" rx="4.0" fill="#8652e6"/>
+<text class="puzzle-percent" x="302.80" y="103.13" text-anchor="middle" dominant-baseline="middle">2.1%</text>
+<rect class="puzzle-rect delay-7" x="220.21" y="115.93" width="165.18" height="18.07" rx="4.0" fill="#24a3df"/>
+<text class="puzzle-percent" x="302.80" y="124.96" text-anchor="middle" dominant-baseline="middle">1.6%</text>
+<rect class="puzzle-rect delay-8" x="387.40" y="1.00" width="42.36" height="70.22" rx="4.0" fill="#4d54e4"/>
+<text class="puzzle-text" x="408.58" y="34.11" text-anchor="middle" dominant-baseline="middle">CSS</text>
+<text class="puzzle-percent" x="408.58" y="46.11" text-anchor="middle" dominant-baseline="middle">1.4%</text>
+<rect class="puzzle-rect delay-8" x="387.40" y="73.22" width="42.36" height="36.78" rx="4.0" fill="#2fded1"/>
+<text class="puzzle-text" x="408.58" y="89.61" text-anchor="middle" dominant-baseline="middle">Shell</text>
+<text class="puzzle-percent" x="408.58" y="101.61" text-anchor="middle" dominant-baseline="middle">0.4%</text>
 <rect class="puzzle-rect delay-8" x="431.76" y="1.00" width="22.24" height="55.00" rx="4.0" fill="#498be1"/>
 <rect class="puzzle-rect delay-8" x="431.76" y="58.00" width="22.24" height="52.00" rx="4.0" fill="#5b3add"/>
-<rect class="puzzle-rect delay-8" x="387.38" y="112.00" width="41.18" height="11.09" rx="3.3" fill="#45c4de"/>
-<rect class="puzzle-rect delay-8" x="387.38" y="125.08" width="41.18" height="8.92" rx="2.7" fill="#4562dd"/>
-<rect class="puzzle-rect delay-8" x="430.56" y="112.00" width="23.44" height="11.58" rx="3.4" fill="#8540db"/>
-<rect class="puzzle-rect delay-8" x="430.56" y="125.58" width="23.44" height="8.42" rx="2.6" fill="#4fa2dd"/>
+<rect class="puzzle-rect delay-8" x="387.40" y="112.00" width="41.17" height="11.09" rx="3.3" fill="#45c4de"/>
+<rect class="puzzle-rect delay-8" x="387.40" y="125.08" width="41.17" height="8.92" rx="2.7" fill="#4562dd"/>
+<rect class="puzzle-rect delay-8" x="430.57" y="112.00" width="23.43" height="11.58" rx="3.4" fill="#8540db"/>
+<rect class="puzzle-rect delay-8" x="430.57" y="125.58" width="23.43" height="8.42" rx="2.6" fill="#4fa2dd"/>
 
     </g>
   </g>
