@@ -105,6 +105,48 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-29T02:26:40+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "47ae064f42060527375853adae7436f601bb5f87",
+      "description": "fix: support IntelliJ Platform 2026.3 and modernize build",
+      "is_private": false,
+      "timestamp": "2026-12-29T02:50:40+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "9c40bf17ade1e722a11ee0a7775eaec1a6dce865",
+      "description": "docs: record post-upgrade bug review and validation limits",
+      "is_private": false,
+      "timestamp": "2026-12-29T02:51:44+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "dad78ba3228237d57bfefe6160d51941b79d749e",
+      "description": "fix: release editor listeners and apply highlighting settings immediately",
+      "is_private": false,
+      "timestamp": "2026-12-29T11:27:16+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T12:22:15+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T12:25:05+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "b495916453cfef7f76ac7722da98433cb2d721d2",
+      "description": "build: add IntelliJ IDEA 2026.3.2 development sandbox",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:36:03+00:00"
     }
   ]
 }

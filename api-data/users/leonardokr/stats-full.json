@@ -2,124 +2,124 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6176,
-    "repositories_count": 35,
+    "total_contributions": 6184,
+    "repositories_count": 36,
     "total_stars": 32,
     "total_forks": 5,
-    "total_followers": 173,
+    "total_followers": 172,
     "total_following": 221,
-    "total_views": 356,
+    "total_views": 374,
     "views_from_date": "2026-11-30",
-    "total_clones": 1340,
+    "total_clones": 1484,
     "clones_from_date": "2026-11-30",
-    "total_pull_requests": 159,
+    "total_pull_requests": 160,
     "total_issues": 250,
-    "lines_added": 1373752,
-    "lines_deleted": 598417,
-    "avg_contribution_percent": "91.92%",
+    "lines_added": 1374928,
+    "lines_deleted": 598459,
+    "avg_contribution_percent": "92.13%",
     "collaborators_count": 7,
     "contributors_count": 6
   },
   "languages": {
     "C++": {
-      "size": 399890,
-      "occurrences": 3,
+      "size": 411148,
+      "occurrences": 4,
       "color": "#f34b7d",
-      "prop": 1.5452556971377662
+      "prop": 1.5871783622316498
+    },
+    "PowerShell": {
+      "size": 1045325,
+      "occurrences": 9,
+      "color": "#012456",
+      "prop": 4.035328449852119
     },
     "CMake": {
       "size": 4236,
       "occurrences": 2,
       "color": "#DA3434",
-      "prop": 0.016368759241480353
+      "prop": 0.016352475367539834
     },
     "Python": {
       "size": 20332810,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 78.57008300112469
+      "prop": 78.49192036776856
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.862899662326717
+      "prop": 3.85905679493413
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.23510577190041254
+      "prop": 0.2348718853427428
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.4087914070969547
+      "prop": 1.4073899214166277
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.498998688683086
+      "prop": 2.496512649330701
     },
     "Batchfile": {
       "size": 7886,
       "occurrences": 8,
       "color": "#C1F12E",
-      "prop": 0.030473096170517956
+      "prop": 0.03044278110208195
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.40608511329743363
+      "prop": 0.40568113406501266
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.009633455332627602
-    },
-    "PowerShell": {
-      "size": 1036636,
-      "occurrences": 8,
-      "color": "#012456",
-      "prop": 4.00577079911502
+      "prop": 0.009623871834579039
     },
     "Kotlin": {
-      "size": 67785,
+      "size": 73608,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.2619349256807709
+      "prop": 0.28415321219402084
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.135953056129658
+      "prop": 2.133828179723587
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 4.968849702446794
+      "prop": 4.963906620262593
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04379686431608553
+      "prop": 0.043753294574054885
     }
   },
   "streak": {
-    "current_streak": 29,
-    "current_streak_range": "Nov 30 - Dec 28, 2026",
+    "current_streak": 30,
+    "current_streak_range": "Nov 30 - Dec 29, 2026",
     "longest_streak": 34,
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6176,
+    "total": 6184,
     "recent": [
       102,
       15,
@@ -129,12 +129,12 @@
       14,
       7,
       12,
-      15,
-      0
+      17,
+      6
     ]
   },
   "repositories": {
-    "count": 35,
+    "count": 36,
     "list": [
       "leonardokr/aokode.github.io",
       "leonardokr/ebook-image-extractor",
@@ -144,6 +144,7 @@
       "leonardokr/leonardokr.github.io",
       "leonardokr/minecraft-java-experience-tweaks",
       "leonardokr/powershell-scripts",
+      "leonardokr/private-repo",
       "leonardokr/private-repo",
       "leonardokr/private-repo",
       "leonardokr/private-repo",
@@ -278,6 +279,48 @@
       "description": "Private commit",
       "is_private": true,
       "timestamp": "2026-12-29T02:26:40+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "47ae064f42060527375853adae7436f601bb5f87",
+      "description": "fix: support IntelliJ Platform 2026.3 and modernize build",
+      "is_private": false,
+      "timestamp": "2026-12-29T02:50:40+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "9c40bf17ade1e722a11ee0a7775eaec1a6dce865",
+      "description": "docs: record post-upgrade bug review and validation limits",
+      "is_private": false,
+      "timestamp": "2026-12-29T02:51:44+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "dad78ba3228237d57bfefe6160d51941b79d749e",
+      "description": "fix: release editor listeners and apply highlighting settings immediately",
+      "is_private": false,
+      "timestamp": "2026-12-29T11:27:16+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T12:22:15+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T12:25:05+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "b495916453cfef7f76ac7722da98433cb2d721d2",
+      "description": "build: add IntelliJ IDEA 2026.3.2 development sandbox",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:36:03+00:00"
     }
   ]
 }
