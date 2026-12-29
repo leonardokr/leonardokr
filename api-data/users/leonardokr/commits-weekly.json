@@ -147,6 +147,34 @@
       "description": "build: add IntelliJ IDEA 2026.3.2 development sandbox",
       "is_private": false,
       "timestamp": "2026-12-29T12:36:03+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "cfa1b39cfa371ff22083d6fe3bbcca9ffe981059",
+      "description": "ci: run tests before packaging releases",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:23:13+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "25a1f88bd1313c9cb9d03f49c5619e717283efe1",
+      "description": "refactor: consolidate highlighting colors and settings UI",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:26:35+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "904ccc19b7d235afeddca178beddd7db0fc53b3b",
+      "description": "feat: validate regex patterns and support case-sensitive matching",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:28:37+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "b5fba5d1bd3d40384c19d790463cf58cc5de886e",
+      "description": "perf: debounce document highlighting with cancellable background matching",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:39:37+00:00"
     }
   ]
 }

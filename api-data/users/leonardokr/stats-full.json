@@ -2,20 +2,20 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6184,
+    "total_contributions": 6188,
     "repositories_count": 36,
     "total_stars": 32,
     "total_forks": 5,
     "total_followers": 172,
     "total_following": 221,
-    "total_views": 374,
-    "views_from_date": "2026-11-30",
+    "total_views": 373,
+    "views_from_date": "2026-12-09",
     "total_clones": 1484,
-    "clones_from_date": "2026-11-30",
+    "clones_from_date": "2026-12-09",
     "total_pull_requests": 160,
     "total_issues": 250,
-    "lines_added": 1374928,
-    "lines_deleted": 598459,
+    "lines_added": 1375648,
+    "lines_deleted": 598896,
     "avg_contribution_percent": "92.13%",
     "collaborators_count": 7,
     "contributors_count": 6
@@ -25,91 +25,91 @@
       "size": 411148,
       "occurrences": 4,
       "color": "#f34b7d",
-      "prop": 1.5871783622316498
+      "prop": 1.586338049954902
     },
     "PowerShell": {
       "size": 1045325,
       "occurrences": 9,
       "color": "#012456",
-      "prop": 4.035328449852119
+      "prop": 4.033191994291856
     },
     "CMake": {
       "size": 4236,
       "occurrences": 2,
       "color": "#DA3434",
-      "prop": 0.016352475367539834
+      "prop": 0.016343817748375195
     },
     "Python": {
       "size": 20332810,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 78.49192036776856
+      "prop": 78.45036377534011
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.85905679493413
+      "prop": 3.8570136642573165
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.2348718853427428
+      "prop": 0.23474753528013306
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.4073899214166277
+      "prop": 1.406644795942844
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.496512649330701
+      "prop": 2.495190901077191
     },
     "Batchfile": {
       "size": 7886,
       "occurrences": 8,
       "color": "#C1F12E",
-      "prop": 0.03044278110208195
+      "prop": 0.030426663541946838
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.40568113406501266
+      "prop": 0.4054663511234658
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.009623871834579039
+      "prop": 0.009618776592705233
     },
     "Kotlin": {
-      "size": 73608,
+      "size": 87330,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.28415321219402084
+      "prop": 0.33694655428838666
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.133828179723587
+      "prop": 2.132698450350657
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 4.963906620262593
+      "prop": 4.961278540285639
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.043753294574054885
+      "prop": 0.043730129924476974
     }
   },
   "streak": {
@@ -119,7 +119,7 @@
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6184,
+    "total": 6188,
     "recent": [
       102,
       15,
@@ -130,7 +130,7 @@
       7,
       12,
       17,
-      6
+      10
     ]
   },
   "repositories": {
@@ -321,6 +321,34 @@
       "description": "build: add IntelliJ IDEA 2026.3.2 development sandbox",
       "is_private": false,
       "timestamp": "2026-12-29T12:36:03+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "cfa1b39cfa371ff22083d6fe3bbcca9ffe981059",
+      "description": "ci: run tests before packaging releases",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:23:13+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "25a1f88bd1313c9cb9d03f49c5619e717283efe1",
+      "description": "refactor: consolidate highlighting colors and settings UI",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:26:35+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "904ccc19b7d235afeddca178beddd7db0fc53b3b",
+      "description": "feat: validate regex patterns and support case-sensitive matching",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:28:37+00:00"
+    },
+    {
+      "repo": "leonardokr/highlight-me-now",
+      "sha": "b5fba5d1bd3d40384c19d790463cf58cc5de886e",
+      "description": "perf: debounce document highlighting with cancellable background matching",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:39:37+00:00"
     }
   ]
 }
