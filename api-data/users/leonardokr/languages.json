@@ -5,91 +5,91 @@
       "size": 399890,
       "occurrences": 3,
       "color": "#f34b7d",
-      "prop": 1.5480547928320676
+      "prop": 1.5452556971377662
     },
     "CMake": {
       "size": 4236,
       "occurrences": 2,
       "color": "#DA3434",
-      "prop": 0.016398409818791763
+      "prop": 0.016368759241480353
     },
     "Python": {
-      "size": 20286018,
+      "size": 20332810,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 78.53126457870313
+      "prop": 78.57008300112469
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.8698969675832937
+      "prop": 3.862899662326717
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.23553164546622485
+      "prop": 0.23510577190041254
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.411343309652032
+      "prop": 1.4087914070969547
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.5035254064829386
+      "prop": 2.498998688683086
     },
     "Batchfile": {
       "size": 7886,
       "occurrences": 8,
       "color": "#C1F12E",
-      "prop": 0.030528295521952752
+      "prop": 0.030473096170517956
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.4068207010025986
+      "prop": 0.40608511329743363
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.00965090549533708
+      "prop": 0.009633455332627602
     },
     "PowerShell": {
       "size": 1036636,
       "occurrences": 8,
       "color": "#012456",
-      "prop": 4.013026902953971
+      "prop": 4.00577079911502
     },
     "Kotlin": {
       "size": 67785,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.2624093979147308
+      "prop": 0.2619349256807709
     },
     "Java": {
       "size": 552754,
       "occurrences": 2,
       "color": "#b07219",
-      "prop": 2.139822148483575
+      "prop": 2.135953056129658
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 4.977850339579866
+      "prop": 4.968849702446794
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04387619850948675
+      "prop": 0.04379686431608553
     }
   }
 }
