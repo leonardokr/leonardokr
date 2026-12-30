@@ -114,6 +114,62 @@
       "timestamp": "2026-12-29T02:26:40+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:34:24+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:38:00+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:40:41+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:41:48+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:44:10+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:45:44+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:47:43+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:48:31+00:00"
+    },
+    {
       "repo": "leonardokr/highlight-me-now",
       "sha": "47ae064f42060527375853adae7436f601bb5f87",
       "description": "fix: support IntelliJ Platform 2026.3 and modernize build",
@@ -128,11 +184,46 @@
       "timestamp": "2026-12-29T02:51:44+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T10:47:40+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:03:06+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "f09f9a72969061e8d276aaf377f2294e7ec889da",
       "description": "build: migrate IntelliJ tooling and verify 2024.2 through 2026.3 compatibility",
       "is_private": false,
       "timestamp": "2026-12-29T11:11:50+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:16:44+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:17:36+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:26:57+00:00"
     },
     {
       "repo": "leonardokr/highlight-me-now",
@@ -212,6 +303,13 @@
       "timestamp": "2026-12-29T12:36:17+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T12:36:57+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "f91f32a4d1a60bbd2fce1e8f83b75a7134b85e10",
       "description": "test(filters): cover UI file detection and persisted invalid patterns",
@@ -268,6 +366,20 @@
       "timestamp": "2026-12-29T12:48:12+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T15:46:53+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T15:49:41+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "be465456a916f3baf6cacae52d78e8f784d54ea1",
       "description": "fix(venv): execute relocated UIC launchers with the current interpreter",
@@ -280,6 +392,20 @@
       "description": "fix(diagnostics): log compiler exit code and executed command",
       "is_private": false,
       "timestamp": "2026-12-29T15:53:34+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T15:54:36+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T16:06:19+00:00"
     },
     {
       "repo": "leonardokr/highlight-me-now",
@@ -338,6 +464,48 @@
       "timestamp": "2026-12-29T18:20:12+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:49:17+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:49:54+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:51:28+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:59:06+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T21:29:54+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T21:31:51+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "9a7710795e8529023c715e9ac9d13ddbe01687b8",
       "description": "feat(progress): show cancellable background compilation tasks",
@@ -378,6 +546,83 @@
       "description": "feat(arm-wrestling): add Arm Wrestling overlay and native hold/push/slam assist",
       "is_private": false,
       "timestamp": "2026-12-29T23:58:58+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T11:02:46+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T11:04:42+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T11:05:14+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-herding-mod",
+      "sha": "0ac9ea6efeb4f412b582ec0f98bdb9e724131931",
+      "description": "feat(herding): guide herd leader directly to mission objective or waypoint",
+      "is_private": false,
+      "timestamp": "2026-12-30T12:55:48+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T13:18:56+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "87ddbcaa0800610269f2fbbc4ceba8a7c1a4853d",
+      "description": "feat(poker): add remaining-deck shuffle and unify F7 plus numeric minigame hotkeys",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:25:44+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-herding-mod",
+      "sha": "d44f73d8a0b4f38c6cc77e97277ef2a3594f1410",
+      "description": "feat(hotkeys): unify context-aware F7 menu across RDR mod suite",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:25:46+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "82dd9ee7dd1358e526550d35e328993c20b612d3",
+      "description": "feat(hotkeys): yield shared F7 and hide HUD during active gambling or herding",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:25:49+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "9ff0015b7c88b7e622e4debae6c65e87d4b9b318",
+      "description": "Merge pull request #3 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:29:28+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "132caf16a25f340afb907ba9f91db2d744805f4f",
+      "description": "Merge pull request #2 from leonardokr/release-please--branches--main--components--rdr-animal-tracker-mod",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:29:37+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-herding-mod",
+      "sha": "feca803c56533c23f9d0e0395aedfe36a08ca207",
+      "description": "chore(ci): add GitHub Actions CI, packaging, and release-please workflow",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:34:13+00:00"
     }
   ]
 }

@@ -2,139 +2,139 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6218,
-    "repositories_count": 37,
+    "total_contributions": 6255,
+    "repositories_count": 38,
     "total_stars": 32,
     "total_forks": 5,
-    "total_followers": 172,
+    "total_followers": 171,
     "total_following": 221,
-    "total_views": 373,
+    "total_views": 412,
     "views_from_date": "2026-12-09",
-    "total_clones": 1484,
+    "total_clones": 1639,
     "clones_from_date": "2026-12-09",
-    "total_pull_requests": 161,
+    "total_pull_requests": 163,
     "total_issues": 250,
-    "lines_added": 1384982,
-    "lines_deleted": 599562,
-    "avg_contribution_percent": "92.37%",
+    "lines_added": 1393849,
+    "lines_deleted": 600537,
+    "avg_contribution_percent": "92.58%",
     "collaborators_count": 7,
     "contributors_count": 6
   },
   "languages": {
+    "Python": {
+      "size": 20600679,
+      "occurrences": 13,
+      "color": "#3572A5",
+      "prop": 77.75717280614802
+    },
+    "PowerShell": {
+      "size": 1046033,
+      "occurrences": 10,
+      "color": "#012456",
+      "prop": 3.9482469845743156
+    },
+    "Batchfile": {
+      "size": 8096,
+      "occurrences": 9,
+      "color": "#C1F12E",
+      "prop": 0.030558316599106967
+    },
     "C++": {
       "size": 633951,
       "occurrences": 5,
       "color": "#f34b7d",
-      "prop": 2.4173703543959637
+      "prop": 2.3928452774605313
     },
     "CMake": {
       "size": 6633,
       "occurrences": 3,
       "color": "#DA3434",
-      "prop": 0.02529283424224968
-    },
-    "PowerShell": {
-      "size": 1045325,
-      "occurrences": 9,
-      "color": "#012456",
-      "prop": 3.9860141646735485
-    },
-    "Python": {
-      "size": 20332810,
-      "occurrences": 12,
-      "color": "#3572A5",
-      "prop": 77.53269908173628
+      "prop": 0.025036229496279216
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.8118966617081322
+      "prop": 3.77322362233363
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.23200160123126112
+      "prop": 0.2296478629598402
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.3901907197147862
+      "prop": 1.3760867433447903
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.466003673848044
-    },
-    "Batchfile": {
-      "size": 7886,
-      "occurrences": 8,
-      "color": "#C1F12E",
-      "prop": 0.03007075091728946
+      "prop": 2.4409851946918812
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.4007234520855988
+      "prop": 0.39665797098364036
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.009506261987928305
+      "prop": 0.009409817599008606
     },
     "Kotlin": {
       "size": 167265,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.637811837709919
+      "prop": 0.6313410111103789
     },
     "Java": {
       "size": 554381,
       "occurrences": 3,
       "color": "#b07219",
-      "prop": 2.11395548621327
+      "prop": 2.092508660391492
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 4.903244518103252
+      "prop": 4.8534993688665855
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.04321860143248272
+      "prop": 0.042780133440498816
     }
   },
   "streak": {
-    "current_streak": 30,
-    "current_streak_range": "Nov 30 - Dec 29, 2026",
+    "current_streak": 31,
+    "current_streak_range": "Nov 30 - Dec 30, 2026",
     "longest_streak": 34,
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6218,
+    "total": 6255,
     "recent": [
       15,
-      3,
+      4,
       44,
       39,
       14,
       7,
       12,
-      18,
-      39,
-      0
+      26,
+      55,
+      12
     ]
   },
   "repositories": {
-    "count": 37,
+    "count": 38,
     "list": [
       "leonardokr/aokode.github.io",
       "leonardokr/ebook-image-extractor",
@@ -144,6 +144,7 @@
       "leonardokr/leonardokr.github.io",
       "leonardokr/minecraft-java-experience-tweaks",
       "leonardokr/powershell-scripts",
+      "leonardokr/private-repo",
       "leonardokr/private-repo",
       "leonardokr/private-repo",
       "leonardokr/private-repo",
@@ -289,6 +290,62 @@
       "timestamp": "2026-12-29T02:26:40+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:34:24+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:38:00+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:40:41+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:41:48+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:44:10+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:45:44+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:47:43+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T02:48:31+00:00"
+    },
+    {
       "repo": "leonardokr/highlight-me-now",
       "sha": "47ae064f42060527375853adae7436f601bb5f87",
       "description": "fix: support IntelliJ Platform 2026.3 and modernize build",
@@ -303,11 +360,46 @@
       "timestamp": "2026-12-29T02:51:44+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T10:47:40+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:03:06+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "f09f9a72969061e8d276aaf377f2294e7ec889da",
       "description": "build: migrate IntelliJ tooling and verify 2024.2 through 2026.3 compatibility",
       "is_private": false,
       "timestamp": "2026-12-29T11:11:50+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:16:44+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:17:36+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T11:26:57+00:00"
     },
     {
       "repo": "leonardokr/highlight-me-now",
@@ -387,6 +479,13 @@
       "timestamp": "2026-12-29T12:36:17+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T12:36:57+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "f91f32a4d1a60bbd2fce1e8f83b75a7134b85e10",
       "description": "test(filters): cover UI file detection and persisted invalid patterns",
@@ -443,6 +542,20 @@
       "timestamp": "2026-12-29T12:48:12+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T15:46:53+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T15:49:41+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "be465456a916f3baf6cacae52d78e8f784d54ea1",
       "description": "fix(venv): execute relocated UIC launchers with the current interpreter",
@@ -455,6 +568,20 @@
       "description": "fix(diagnostics): log compiler exit code and executed command",
       "is_private": false,
       "timestamp": "2026-12-29T15:53:34+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T15:54:36+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T16:06:19+00:00"
     },
     {
       "repo": "leonardokr/highlight-me-now",
@@ -513,6 +640,48 @@
       "timestamp": "2026-12-29T18:20:12+00:00"
     },
     {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:49:17+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:49:54+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:51:28+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T20:59:06+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T21:29:54+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-29T21:31:51+00:00"
+    },
+    {
       "repo": "leonardokr/qt-ui-compiler",
       "sha": "9a7710795e8529023c715e9ac9d13ddbe01687b8",
       "description": "feat(progress): show cancellable background compilation tasks",
@@ -553,6 +722,83 @@
       "description": "feat(arm-wrestling): add Arm Wrestling overlay and native hold/push/slam assist",
       "is_private": false,
       "timestamp": "2026-12-29T23:58:58+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T11:02:46+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T11:04:42+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T11:05:14+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-herding-mod",
+      "sha": "0ac9ea6efeb4f412b582ec0f98bdb9e724131931",
+      "description": "feat(herding): guide herd leader directly to mission objective or waypoint",
+      "is_private": false,
+      "timestamp": "2026-12-30T12:55:48+00:00"
+    },
+    {
+      "repo": "leonardokr/private-repo",
+      "sha": "private",
+      "description": "Private commit",
+      "is_private": true,
+      "timestamp": "2026-12-30T13:18:56+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "87ddbcaa0800610269f2fbbc4ceba8a7c1a4853d",
+      "description": "feat(poker): add remaining-deck shuffle and unify F7 plus numeric minigame hotkeys",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:25:44+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-herding-mod",
+      "sha": "d44f73d8a0b4f38c6cc77e97277ef2a3594f1410",
+      "description": "feat(hotkeys): unify context-aware F7 menu across RDR mod suite",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:25:46+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "82dd9ee7dd1358e526550d35e328993c20b612d3",
+      "description": "feat(hotkeys): yield shared F7 and hide HUD during active gambling or herding",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:25:49+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "9ff0015b7c88b7e622e4debae6c65e87d4b9b318",
+      "description": "Merge pull request #3 from leonardokr/release-please--branches--main--components--rdr-easy-gambling-mod",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:29:28+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-animal-tracker-mod",
+      "sha": "132caf16a25f340afb907ba9f91db2d744805f4f",
+      "description": "Merge pull request #2 from leonardokr/release-please--branches--main--components--rdr-animal-tracker-mod",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:29:37+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-herding-mod",
+      "sha": "feca803c56533c23f9d0e0395aedfe36a08ca207",
+      "description": "chore(ci): add GitHub Actions CI, packaging, and release-please workflow",
+      "is_private": false,
+      "timestamp": "2026-12-30T13:34:13+00:00"
     }
   ]
 }
