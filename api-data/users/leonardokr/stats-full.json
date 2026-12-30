@@ -2,8 +2,8 @@
   "username": "leonardokr",
   "overview": {
     "name": "Leonardo Klein",
-    "total_contributions": 6188,
-    "repositories_count": 36,
+    "total_contributions": 6218,
+    "repositories_count": 37,
     "total_stars": 32,
     "total_forks": 5,
     "total_followers": 172,
@@ -12,104 +12,104 @@
     "views_from_date": "2026-12-09",
     "total_clones": 1484,
     "clones_from_date": "2026-12-09",
-    "total_pull_requests": 160,
+    "total_pull_requests": 161,
     "total_issues": 250,
-    "lines_added": 1375648,
-    "lines_deleted": 598896,
-    "avg_contribution_percent": "92.13%",
+    "lines_added": 1384982,
+    "lines_deleted": 599562,
+    "avg_contribution_percent": "92.37%",
     "collaborators_count": 7,
     "contributors_count": 6
   },
   "languages": {
     "C++": {
-      "size": 411148,
-      "occurrences": 4,
+      "size": 633951,
+      "occurrences": 5,
       "color": "#f34b7d",
-      "prop": 1.586338049954902
+      "prop": 2.4173703543959637
+    },
+    "CMake": {
+      "size": 6633,
+      "occurrences": 3,
+      "color": "#DA3434",
+      "prop": 0.02529283424224968
     },
     "PowerShell": {
       "size": 1045325,
       "occurrences": 9,
       "color": "#012456",
-      "prop": 4.033191994291856
-    },
-    "CMake": {
-      "size": 4236,
-      "occurrences": 2,
-      "color": "#DA3434",
-      "prop": 0.016343817748375195
+      "prop": 3.9860141646735485
     },
     "Python": {
       "size": 20332810,
       "occurrences": 12,
       "color": "#3572A5",
-      "prop": 78.45036377534011
+      "prop": 77.53269908173628
     },
     "JavaScript": {
       "size": 999663,
       "occurrences": 6,
       "color": "#f1e05a",
-      "prop": 3.8570136642573165
+      "prop": 3.8118966617081322
     },
     "C": {
       "size": 60842,
       "occurrences": 5,
       "color": "#555555",
-      "prop": 0.23474753528013306
+      "prop": 0.23200160123126112
     },
     "CSS": {
       "size": 364575,
       "occurrences": 5,
       "color": "#663399",
-      "prop": 1.406644795942844
+      "prop": 1.3901907197147862
     },
     "HTML": {
       "size": 646705,
       "occurrences": 5,
       "color": "#e34c26",
-      "prop": 2.495190901077191
+      "prop": 2.466003673848044
     },
     "Batchfile": {
       "size": 7886,
       "occurrences": 8,
       "color": "#C1F12E",
-      "prop": 0.030426663541946838
+      "prop": 0.03007075091728946
     },
     "Shell": {
       "size": 105089,
       "occurrences": 5,
       "color": "#89e051",
-      "prop": 0.4054663511234658
+      "prop": 0.4007234520855988
     },
     "Dockerfile": {
       "size": 2493,
       "occurrences": 4,
       "color": "#384d54",
-      "prop": 0.009618776592705233
+      "prop": 0.009506261987928305
     },
     "Kotlin": {
-      "size": 87330,
+      "size": 167265,
       "occurrences": 2,
       "color": "#A97BFF",
-      "prop": 0.33694655428838666
+      "prop": 0.637811837709919
     },
     "Java": {
-      "size": 552754,
-      "occurrences": 2,
+      "size": 554381,
+      "occurrences": 3,
       "color": "#b07219",
-      "prop": 2.132698450350657
+      "prop": 2.11395548621327
     },
     "TypeScript": {
       "size": 1285867,
       "occurrences": 2,
       "color": "#3178c6",
-      "prop": 4.961278540285639
+      "prop": 4.903244518103252
     },
     "TeX": {
       "size": 11334,
       "occurrences": 1,
       "color": "#3D6117",
-      "prop": 0.043730129924476974
+      "prop": 0.04321860143248272
     }
   },
   "streak": {
@@ -119,9 +119,8 @@
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
-    "total": 6188,
+    "total": 6218,
     "recent": [
-      102,
       15,
       3,
       44,
@@ -129,12 +128,13 @@
       14,
       7,
       12,
-      17,
-      10
+      18,
+      39,
+      0
     ]
   },
   "repositories": {
-    "count": 36,
+    "count": 37,
     "list": [
       "leonardokr/aokode.github.io",
       "leonardokr/ebook-image-extractor",
@@ -165,6 +165,7 @@
       "leonardokr/qt-ui-compiler",
       "leonardokr/rdr-animal-tracker-mod",
       "leonardokr/rdr-easy-gambling-mod",
+      "leonardokr/rdr-easy-herding-mod",
       "leonardokr/sacred-gold-gamefix",
       "leonardokr/sacred-gold-interactive-map",
       "leonardokr/sacred-gold-language-loader",
@@ -239,6 +240,13 @@
       "timestamp": "2026-12-28T17:12:06+00:00"
     },
     {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "d11bb6bd183217b571d91822e8a95234b842e624",
+      "description": "feat(minigames): add Five Finger Fillet, Horseshoes, and native dynamic input",
+      "is_private": false,
+      "timestamp": "2026-12-28T17:28:48+00:00"
+    },
+    {
       "repo": "leonardokr/private-repo",
       "sha": "private",
       "description": "Private commit",
@@ -295,6 +303,13 @@
       "timestamp": "2026-12-29T02:51:44+00:00"
     },
     {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "f09f9a72969061e8d276aaf377f2294e7ec889da",
+      "description": "build: migrate IntelliJ tooling and verify 2024.2 through 2026.3 compatibility",
+      "is_private": false,
+      "timestamp": "2026-12-29T11:11:50+00:00"
+    },
+    {
       "repo": "leonardokr/highlight-me-now",
       "sha": "dad78ba3228237d57bfefe6160d51941b79d749e",
       "description": "fix: release editor listeners and apply highlighting settings immediately",
@@ -316,11 +331,130 @@
       "timestamp": "2026-12-29T12:25:05+00:00"
     },
     {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "c4b5b5ca967cd058acf56ded47a5974b7d96c7ed",
+      "description": "fix(release): recognize all breaking changes and commit footers",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:33:30+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "dc14b4bd1be201ea11a94468dad05f5b95063996",
+      "description": "fix(paths): preserve absolute compiler paths in relative mode",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:33:43+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "abac3e8f2d34f43138e0a90fd38ef644bae7f1cc",
+      "description": "fix(i18n): use the supported DynamicBundle constructor",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:34:18+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "9451177250b1216205dc5d005b736671dae4ea4f",
+      "description": "fix(output): generate native Qt headers and honor explicit file paths",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:34:18+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "7ebea27b402d2f5e65e94ddb144ddee773337fb4",
+      "description": "fix(compiler): handle startup and path preparation failures",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:34:49+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "8a0abf3d8185ce8c6425977f0415b38c063f3c32",
+      "description": "fix(ui): refresh generated files without blocking the event thread",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:35:06+00:00"
+    },
+    {
       "repo": "leonardokr/highlight-me-now",
       "sha": "b495916453cfef7f76ac7722da98433cb2d721d2",
       "description": "build: add IntelliJ IDEA 2026.3.2 development sandbox",
       "is_private": false,
       "timestamp": "2026-12-29T12:36:03+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "5c1f0461de47592096066c728a13e17369b3c2d8",
+      "description": "fix(compilation): serialize output publication and cancel disposed project work",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:36:17+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "f91f32a4d1a60bbd2fce1e8f83b75a7134b85e10",
+      "description": "test(filters): cover UI file detection and persisted invalid patterns",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:37:26+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "a60b2b38687d9071af86e7a01c5d02678279a14d",
+      "description": "fix(listener): deduplicate saves and ignore invalid project files",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:37:26+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "aa10c826a3e6cb80beda804154dcbe985c66afff",
+      "description": "feat(diagnostics): show compiler stderr and localize runtime errors",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:37:26+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "214753205cd93bb2382ea23f2413328fe278314d",
+      "description": "ci: validate pull requests on Windows and Linux",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:37:27+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "56379a5510ae5340b92e515b7319be2a69a26f12",
+      "description": "build: ignore generated Kotlin compiler caches",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:39:14+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "f75b6f9d063a506228ab3a07a415abc0c2ffb427",
+      "description": "fix(notifications): discard callbacks after project disposal",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:39:14+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "fa9d0cb812d53e177808c30c3c84e1a3cb0d3c3e",
+      "description": "docs: explain output paths and compilation guarantees",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:42:59+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "65ce8151701ec87b25cf0769b9845e894759b636",
+      "description": "test(integration): exercise installed UIC success and failure paths",
+      "is_private": false,
+      "timestamp": "2026-12-29T12:48:12+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "be465456a916f3baf6cacae52d78e8f784d54ea1",
+      "description": "fix(venv): execute relocated UIC launchers with the current interpreter",
+      "is_private": false,
+      "timestamp": "2026-12-29T15:52:22+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "6a0aa27af20190d62e5e61ac75229f50088560f0",
+      "description": "fix(diagnostics): log compiler exit code and executed command",
+      "is_private": false,
+      "timestamp": "2026-12-29T15:53:34+00:00"
     },
     {
       "repo": "leonardokr/highlight-me-now",
@@ -344,11 +478,81 @@
       "timestamp": "2026-12-29T16:28:37+00:00"
     },
     {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "753652b299e986f22fc7cbdc202203a32dc60002",
+      "description": "fix(settings): validate paths in the selected project",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:31:16+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "98c1c8182f5424e8d01be009e412ef90aa506f6e",
+      "description": "fix(settings): isolate project preferences and migrate global defaults",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:33:27+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "ff3536b93956694571b6fafc8d4398ad6cdf8082",
+      "description": "feat(batch): compile selected UI files directories and whole projects",
+      "is_private": false,
+      "timestamp": "2026-12-29T16:38:02+00:00"
+    },
+    {
       "repo": "leonardokr/highlight-me-now",
       "sha": "b5fba5d1bd3d40384c19d790463cf58cc5de886e",
       "description": "perf: debounce document highlighting with cancellable background matching",
       "is_private": false,
       "timestamp": "2026-12-29T16:39:37+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "2d9c1eeb11fa1738b2479da79326b3745561d589",
+      "description": "fix(fillet): measure auto-press cadence from verified step entry to prevent early cuts",
+      "is_private": false,
+      "timestamp": "2026-12-29T18:20:12+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "9a7710795e8529023c715e9ac9d13ddbe01687b8",
+      "description": "feat(progress): show cancellable background compilation tasks",
+      "is_private": false,
+      "timestamp": "2026-12-29T23:17:19+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "fcb72a3f7da8b0e62ac45d20dac2e4e466025d6d",
+      "description": "test(core): cover compilation orchestration and executable selection",
+      "is_private": false,
+      "timestamp": "2026-12-29T23:27:27+00:00"
+    },
+    {
+      "repo": "leonardokr/qt-ui-compiler",
+      "sha": "00960b86c3e0a7a978bfd34e8898954f67303016",
+      "description": "fix(batch): use cancellable reads supported by both IDE baselines",
+      "is_private": false,
+      "timestamp": "2026-12-29T23:30:27+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-herding-mod",
+      "sha": "6b44747fc99332c17fd1d0f9a37e4aff0061643c",
+      "description": "feat: initial release of RDR Easy Herding mod",
+      "is_private": false,
+      "timestamp": "2026-12-29T23:58:45+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "258f0b4912c19ca92853f9e6e0074374cdafdf96",
+      "description": "fix(horseshoes): lock ballistic Ringer calibration on fast swings",
+      "is_private": false,
+      "timestamp": "2026-12-29T23:58:57+00:00"
+    },
+    {
+      "repo": "leonardokr/rdr-easy-gambling-mod",
+      "sha": "53d54e58af24fe78d8749762f5344e8cdd24f049",
+      "description": "feat(arm-wrestling): add Arm Wrestling overlay and native hold/push/slam assist",
+      "is_private": false,
+      "timestamp": "2026-12-29T23:58:58+00:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "username": "leonardokr",
-  "repositories_count": 36,
+  "repositories_count": 37,
   "repositories": [
     "leonardokr/aokode.github.io",
     "leonardokr/ebook-image-extractor",
@@ -31,6 +31,7 @@
     "leonardokr/qt-ui-compiler",
     "leonardokr/rdr-animal-tracker-mod",
     "leonardokr/rdr-easy-gambling-mod",
+    "leonardokr/rdr-easy-herding-mod",
     "leonardokr/sacred-gold-gamefix",
     "leonardokr/sacred-gold-interactive-map",
     "leonardokr/sacred-gold-language-loader",
