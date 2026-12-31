@@ -73,14 +73,14 @@
 <rect class="puzzle-rect delay-3" x="260.24" y="48.26" width="121.12" height="40.62" rx="4.0" fill="#2e1ad5"/>
 <text class="puzzle-text" x="320.80" y="66.57" text-anchor="middle" dominant-baseline="middle">PowerShell</text>
 <text class="puzzle-percent" x="320.80" y="78.57" text-anchor="middle" dominant-baseline="middle">3.9%</text>
-<rect class="puzzle-rect delay-4" x="1.00" y="90.88" width="204.24" height="22.88" rx="4.0" fill="#57dee9"/>
+<rect class="puzzle-rect delay-4" x="1.00" y="90.88" width="204.23" height="22.87" rx="4.0" fill="#57dee9"/>
 <text class="puzzle-percent" x="103.12" y="102.32" text-anchor="middle" dominant-baseline="middle">3.8%</text>
-<rect class="puzzle-rect delay-5" x="1.00" y="115.76" width="204.24" height="18.24" rx="4.0" fill="#1d54dc"/>
+<rect class="puzzle-rect delay-5" x="1.00" y="115.76" width="204.23" height="18.24" rx="4.0" fill="#1d54dc"/>
 <text class="puzzle-percent" x="103.12" y="124.88" text-anchor="middle" dominant-baseline="middle">2.5%</text>
-<rect class="puzzle-rect delay-6" x="207.24" y="90.88" width="174.12" height="21.43" rx="4.0" fill="#8652e6"/>
-<text class="puzzle-percent" x="294.30" y="101.59" text-anchor="middle" dominant-baseline="middle">2.4%</text>
-<rect class="puzzle-rect delay-7" x="207.24" y="114.31" width="174.12" height="19.69" rx="4.0" fill="#24a3df"/>
-<text class="puzzle-percent" x="294.30" y="124.15" text-anchor="middle" dominant-baseline="middle">2.1%</text>
+<rect class="puzzle-rect delay-6" x="207.23" y="90.88" width="174.12" height="21.43" rx="4.0" fill="#8652e6"/>
+<text class="puzzle-percent" x="294.29" y="101.60" text-anchor="middle" dominant-baseline="middle">2.4%</text>
+<rect class="puzzle-rect delay-7" x="207.23" y="114.31" width="174.12" height="19.69" rx="4.0" fill="#24a3df"/>
+<text class="puzzle-percent" x="294.29" y="124.15" text-anchor="middle" dominant-baseline="middle">2.1%</text>
 <rect class="puzzle-rect delay-8" x="383.35" y="1.00" width="44.46" height="64.68" rx="4.0" fill="#4d54e4"/>
 <text class="puzzle-text" x="405.58" y="31.34" text-anchor="middle" dominant-baseline="middle">CSS</text>
 <text class="puzzle-percent" x="405.58" y="43.34" text-anchor="middle" dominant-baseline="middle">1.4%</text>
