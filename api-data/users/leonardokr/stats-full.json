@@ -113,15 +113,14 @@
     }
   },
   "streak": {
-    "current_streak": 31,
-    "current_streak_range": "Nov 30 - Dec 30, 2026",
+    "current_streak": 0,
+    "current_streak_range": "No streak",
     "longest_streak": 34,
     "longest_streak_range": "Feb 08 - Mar 13, 2026"
   },
   "contributions": {
     "total": 6262,
     "recent": [
-      4,
       44,
       39,
       14,
@@ -130,6 +129,7 @@
       26,
       55,
       19,
+      0,
       0
     ]
   },
